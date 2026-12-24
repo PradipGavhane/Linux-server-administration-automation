@@ -44,5 +44,19 @@ Daily automated backup at 2:00 AM IST using Cron.
 - Virtualization: Oracle VirtualBox
 - Web Server: Nginx
 
+## Project Screenshots
+
+### Nginx Web Server
+![Nginx Website](screenshots/nginx-website.png)
+
+### Linux System Monitoring
+![Linux Monitoring](screenshots/linux-monitoring.png)
+
+### Automated Backup Archives
+![Backup Archives](screenshots/backup-archives.png)
+
+### Cron Job Scheduling
+![Cron Schedule](screenshots/cron-schedule.png)
+
 ## Author
 Pradip Gavhane
