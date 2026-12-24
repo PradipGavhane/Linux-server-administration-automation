@@ -50,7 +50,7 @@ Daily automated backup at 2:00 AM IST using Cron.
 ![Nginx Website](screenshots/nginx-website.png)
 
 ### Linux System Monitoring
-![Linux Monitoring](screenshots/linux-Monitoring.png)
+![Linux Monitoring](screenshots/Linux-Monitoring.png)
 
 ### Automated Backup Archives
 ![Backup Archives](screenshots/backup-archives.png)
